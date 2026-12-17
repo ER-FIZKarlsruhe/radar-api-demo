@@ -83,7 +83,7 @@
       },
       "publishers":{
          "publisher":[{
-            value:"RADAR-Projektteam"
+            "value":"RADAR-Projektteam"
             }
          ]
       },
@@ -162,7 +162,7 @@
       "rightsHolders":{
          "rightsHolder":[
             { 
-                value:"Lorem Ipsums Online Library"
+                "value":"Lorem Ipsums Online Library"
             }
          ]
       },
